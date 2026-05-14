@@ -38,6 +38,12 @@
 - [TGI (HuggingFace)](https://github.com/huggingface/text-generation-inference) — Production LLM serving. `Python` `Rust`
 - [LocalAI](https://localai.io/) — Self-hosted OpenAI API compatible server. `Go`
 
+## Prediction & Forecasting
+
+*ML models as a service — predict churn, demand, fraud, and more.*
+
+- **[Prophet AI](https://github.com/anxovatomica/prophet-ai)** — 8 ML models in one API: virality, fraud, lead scoring, demand forecasting, price optimization, churn, API failure, sentiment. Real-time. Self-hosted. `Python` `FastAPI` `scikit-learn`
+
 ## Model Serving
 
 - [BentoML](https://bentoml.com/) — Model serving framework. `Python`
