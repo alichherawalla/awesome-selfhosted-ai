@@ -37,6 +37,7 @@
 - [vLLM](https://github.com/vllm-project/vllm) — High-throughput LLM serving. `Python` `CUDA`
 - [TGI (HuggingFace)](https://github.com/huggingface/text-generation-inference) — Production LLM serving. `Python` `Rust`
 - [LocalAI](https://localai.io/) — Self-hosted OpenAI API compatible server. `Go`
+- [Off Grid AI Desktop](https://github.com/off-grid-ai/off-grid-ai-desktop) — Local-first macOS app: LLM chat, image gen, dictation, RAG memory, MCP. No cloud. `Electron` `llama.cpp`
 
 ## Prediction & Forecasting
 
