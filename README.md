@@ -20,6 +20,7 @@
 - [LiteLLM](https://github.com/BerriAI/litellm) — Universal LLM API with 100+ providers. Advanced retry policies. `Python`
 - [OpenRouter](https://openrouter.ai/) — Hosted LLM aggregator with 200+ models. Per-token pricing. `SaaS`
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) — Enterprise LLM proxy with caching and analytics. `SaaS`
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — Self-hosted AI API gateway with key-pool failover, rate limits, and prepaid billing. `Go` `React`
 
 ## Deployment Automation
 
